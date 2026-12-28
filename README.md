@@ -14,12 +14,12 @@ The other 23 projects are offline labs with synthetic data. I set the direction 
 
 | Project | What the demo shows |
 | --- | --- |
-| [Edge video analytics](https://github.com/wsrtoha/edge-video-analytics-evaluation-lab) | Raising the detection threshold from 50 to 70 removes the only false alarm but misses one of three events. |
+| [Edge video analytics](https://github.com/wsrtoha/edge-video-analytics-evaluation-lab) | Raising the score threshold from 50 to 70 removes the only false alarm in the four demo clips but misses one of the three events. |
 | [Security system commissioning](https://github.com/wsrtoha/security-system-commissioning-toolkit) | A help point passes its retest, then fails two days later. The issue reopens. |
 | [Video recording integrity](https://github.com/wsrtoha/video-recording-integrity-auditor) | One segment is missing and another is kept past its retention limit. The audit flags both. |
-| [Access control formats](https://github.com/wsrtoha/access-control-format-validator) | Two formats use the same number of bits but put the field boundary in different places. |
-| [AI tool security review](https://github.com/wsrtoha/ai-tool-security-evaluation-framework) | A help desk bid stays on hold because nothing shows where its data goes or that a person approves replies. |
-| [Model Context Protocol (MCP)](https://github.com/wsrtoha/governed-mcp-integration-lab) | A local server checks each tool call against a fixed profile and logs both allowed and denied calls. |
+| [Access control formats](https://github.com/wsrtoha/access-control-format-validator) | Two invented formats use the same number of bits but put the field boundary in different places. |
+| [AI tool security review](https://github.com/wsrtoha/ai-tool-security-evaluation-framework) | A help desk proposal stays on hold because no one has shown where its data goes or that a person controls release of the draft. |
+| [Model Context Protocol (MCP) integration](https://github.com/wsrtoha/governed-mcp-integration-lab) | A local server checks each tool call against a fixed profile and logs both allowed and denied calls. |
 
 ## Physical security and infrastructure
 
@@ -34,7 +34,7 @@ The other 23 projects are offline labs with synthetic data. I set the direction 
 
 - [AI message bus](https://github.com/wsrtoha/cross-platform-ai-message-bus) simulates assistants exchanging requests and replies as JSON files and flags overdue messages.
 - [Session recovery](https://github.com/wsrtoha/cross-platform-ai-continuity-protocol) models how a new AI session rebuilds decisions and open tasks from verified checkpoints.
-- [Service recovery](https://github.com/wsrtoha/self-healing-ai-infrastructure) tests when automated recovery should proceed, wait for a dependency or require approval.
+- [Service recovery](https://github.com/wsrtoha/self-healing-ai-infrastructure) tests when automated recovery should proceed, when a dependency blocks it, or when it needs approval.
 - [Local AI privacy](https://github.com/wsrtoha/privacy-first-local-ai-infrastructure) models a workflow that keeps raw text local and checks which result fields may leave.
 - [Document verification](https://github.com/wsrtoha/evidence-grounded-document-pipeline) checks each factual sentence against a synthetic fact catalog before allowing export.
 - [Message archive recovery](https://github.com/wsrtoha/ai-message-bus-archive-manager) verifies file hashes and restores completed conversations byte for byte.
@@ -43,6 +43,6 @@ The other 23 projects are offline labs with synthetic data. I set the direction 
 
 - [API reliability](https://github.com/wsrtoha/enterprise-api-integration-reliability-lab) tests how a client handles a lost reply after the server has already saved a change.
 - [Workflow monitoring](https://github.com/wsrtoha/workflow-liveness-auditor) compares schedules, execution logs and delivery records to find missing results.
-- [Agent credential exposure](https://github.com/wsrtoha/agent-credential-exposure-auditor) checks access grants and tracks credential labels without reading secret values.
-- [Vulnerability remediation](https://github.com/wsrtoha/vulnerability-remediation-pipeline) reopens a finding when a later check fails after a successful retest.
+- [Agent credential exposure](https://github.com/wsrtoha/agent-credential-exposure-auditor) checks credential labels and active grants against a policy without reading secret values.
+- [Vulnerability remediation](https://github.com/wsrtoha/vulnerability-remediation-pipeline) reopens a finding when a later check fails after an earlier check passed.
 - [Support triage](https://github.com/wsrtoha/enterprise-technical-support-automation) ranks troubleshooting guides against a ticket timeline and lists the evidence still needed.
